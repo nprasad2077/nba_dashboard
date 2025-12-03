@@ -1,1 +1,5 @@
-# nba_dashboard
+# NBA Dashboard
+
+## Backend
+
+Gin
